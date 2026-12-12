@@ -78,7 +78,7 @@ Como se puede acomodar de 40 maneras, sería mucho más difícil de descifrar: h
 
 **Confrontación (P1, P2, P3 vs. lo encontrado):**
 
-En P2 predije que el dibujo sería una cuadrícula de ceros y unos y que el receptor tendría que descubrir filas, columnas y el significado de cada bit; coincidió, pero subestimé cuánto se adivina: el significado casi nunca se deduce. En P3 predije dos formas posibles (23×73 y 1×1679), 4 contando rotaciones; al dibujar vi que 23 columnas da la imagen y 73 columnas es ruido, así que el producto de dos primos sí ayudó. En P1 ⚠️ completar con tus 3 ideas y decir si funcionaron. La diferencia la atribuyo a que yo pensaba en el dato como números y no como convenciones.
+En P2 predije que el dibujo sería una cuadrícula de ceros y unos y que el receptor tendría que descubrir filas, columnas y el significado de cada bit; coincidió, pero subestimé cuánto se adivina: el significado casi nunca se deduce. En P3 predije dos formas posibles (23×73 y 1×1679), 4 contando rotaciones; al dibujar vi que 23 columnas da la imagen y 73 columnas es ruido, así que el producto de dos primos sí ayudó. 
 
 **Representar es...**
 
