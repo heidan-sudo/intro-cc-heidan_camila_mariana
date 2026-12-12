@@ -90,6 +90,6 @@
 > Escríbelo como los pasos que el receptor tendría que **deducir**, en orden. Ejemplo de arranque: "1. Darse cuenta de que el mensaje es un rectángulo de tantas columnas". Luego pregúntate: ¿cómo descubre la base? ¿cómo sabe qué dice cada sección?
 
 ## Cierre
-- [ ] Reiniciar y ejecutar todo, sin errores
-- [ ] Copia guardada en el repo `intro-cc` (cada integrante)
-- [ ] Foto de la tabla de seguimiento subida
+-Reiniciar y ejecutar todo, sin errores -hechp
+-Copia guardada en el repo `intro-cc` -hecho
+- Foto de la tabla de seguimiento subida 
